@@ -1,0 +1,20 @@
+{
+  "name": "siphash24",
+  "package": "siphash24",
+  "version": "1.0.0",
+  "title": "مكتبة siphash24 — مكتبة siphash24 للغة APL للغة APL",
+  "description": "مكتبة siphash24 للغة APL. كلمات عربية للغة APL تلف حزمة siphash24.",
+  "entry": "siphash24_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "siphash24"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "siphash24"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-siphash24"
+}

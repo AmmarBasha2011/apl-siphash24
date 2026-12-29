@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة siphash24 للغة APL
 
 مكتبة siphash24 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `siphash24`.
